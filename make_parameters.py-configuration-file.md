@@ -30,7 +30,8 @@
   - Type: bool
   - Valid values: True, False
 9.  **AGGREGATE**
-  **Note: _This should only be used when routing to coastal grid cells for CESM_**
+
+  Note: _This should only be used when routing to coastal grid cells for CESM_
   - Description: Aggregate all [POUR_POINTS] inside each [DOMAIN] grid cell
   - Type: bool
   - Valid values: True, False
@@ -38,7 +39,8 @@
   - Description: Size of pad to add to aggregated files prior to remapping
   - Type: int
 11.  **NETCDF_FORMAT**
-  **_Note: For use with CESM, NETCDF3_CLASSIC is recommended._**
+
+  _Note: For use with CESM, NETCDF3_CLASSIC is recommended._
   - Description: Output parameter file format
   - Type: char
   - Valid values: NETCDF3_CLASSIC, NETCDF3_64BIT, NETCDF4_CLASSIC, and NETCDF4
@@ -46,7 +48,8 @@
   - Description: Length of unit hydrograph subset in days
   - Type: int
 13.  **CONSTRAIN_FRACTIONS**
-  **_Note: True when routing to coastal grid cells, else False_**
+
+  _Note: True when routing to coastal grid cells, else False_
   - Description: Constrain the final unit hydrographs sum to be less than or equal to the domain fractions
   - Type: bool
   - Valid values: True, False
