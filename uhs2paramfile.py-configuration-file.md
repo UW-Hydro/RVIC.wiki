@@ -17,6 +17,7 @@
   - Description: case run directory
   - Type: char 
 7.  **NETCDF_FORMAT**
+
   _Note: For use with CESM, NETCDF3_CLASSIC is recommended._
   - Description: Output parameter file format
   - Type: char
@@ -71,6 +72,7 @@ Domain file describing the grid that the UHS files were developed on.
 
 ###NEW DOMAIN
 Domain file describing the grid that the routing will be done on.  (Optional)
+
 1.  **FILE_NAME**
   - Description: Path to CESM complaint domain file
   - Type: char
