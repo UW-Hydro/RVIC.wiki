@@ -26,6 +26,13 @@ To install Anaconda, follow these two simple steps (check to make sure the insta
 
 ```bash Anaconda-1.9.1-Linux-x86_64.sh```
 
+3.  setup a virtual environment for RVIC
+
+```
+conda create -n rvic anaconda
+source activate rvic
+```
+
 Now, download the RVIC source code:
 
 ```git clone git@github.com:jhamman/RVIC.git RVIC```
