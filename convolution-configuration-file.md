@@ -56,6 +56,12 @@
   - Description: Restart file format
   - Type: char
   - Valid values: NETCDF3_CLASSIC, NETCDF3_64BIT, NETCDF4_CLASSIC, and NETCDF4
+17.  **Output parameter file compression options**
+  
+Descriptions of these options can be found in the [netCDF4-Python package](http://unidata.github.io/netcdf4-python/netCDF4.Dataset-class.html#createVariable)
+- NETCDF_ZLIB: False (bool)
+- NETCDF_COMPLEVEL: 4 (int)
+- NETCDF_SIGFIGS: None (bool or int)
 
 ###HISTORY
 1.  **RVICHIST_NTAPES**
