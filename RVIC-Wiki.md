@@ -31,6 +31,7 @@ Now, download the RVIC source code:
 ```git clone git@github.com:jhamman/RVIC.git RVIC```
 
 From the RVIC source code repository, RVIC can be installed using Python's `distutils`:
+
 ```python setup.py install```
 
 This installs a top level script, `rvic_model`, into your bin/ directory and the `rvic` package into your Python path. 
