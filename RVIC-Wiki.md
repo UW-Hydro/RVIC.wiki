@@ -52,21 +52,21 @@ The `rvic` package is also available from within the Python interpreter.  For ex
 **If you are starting from scratch:**
 
   1.  [Begin by developing the necessary inputs](https://github.com/jhamman/RVIC/wiki/Developing-RVIC-input-files)
-  2.  [Setup the `parameters` configuration file](https://github.com/jhamman/RVIC/wiki/make_parameters.py-configuration-file)
+  2.  [Setup the `parameters` configuration file](https://github.com/jhamman/RVIC/wiki/parameters-configuration-file)
   3.  run `rvic_model parameters your_config_file -np=$NPROCESSORS`
     
     where $NPROCESSORS is the number of processors to use
  
 **If you are migrating from an existing routing model setup based on the C version of the original [VIC routing model](https://github.com/UW-Hydro/VIC_Routing):**
 
-  1.  [Setup the `convert` config file.](https://github.com/jhamman/RVIC/wiki/uhs2paramfile.py-configuration-file)
+  1.  [Setup the `convert` config file.](https://github.com/jhamman/RVIC/wiki/convert-configuration-file)
   2.  run `rvic_model convert your_config_file`
 
-*Note, only the C version of the routing model is currently able to be converted to RVIC parameters.  If you need to convert a routing setup from the Fortran version of the routing model, a converter will need to be written in `rvic/convert.py`.  A stub for this is already present in the code.*
+*Note, only the C version of the routing model is currently able to be converted to RVIC parameters.  If you need to convert a routing setup from the Fortran version of the routing model, a converter will need to be written in [`rvic/core/convert.py`](https://github.com/jhamman/RVIC/blob/feature/output_file_chunks/rvic/core/convert.py).  A stub for this is already present in the code.*
 
 ####Doing the Streamflow Routing
-  1.  [Setup the `convolution` configuration file](https://github.com/jhamman/RVIC/wiki/rvic_model.py-configuration-file)
+  1.  [Setup the `convolution` configuration file](https://github.com/jhamman/RVIC/wiki/convolution-configuration-file)
   2.  run `rvic_model convolution your_config_file`
 
-Examples of all configuration files can be found in `RVIC/config/` directory
+Examples of all configuration files can be found in `[RVIC/config/](https://github.com/jhamman/RVIC/tree/master/config)` directory
 
