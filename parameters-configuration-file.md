@@ -44,10 +44,18 @@
   - Description: Output parameter file format
   - Type: char
   - Valid values: NETCDF3_CLASSIC, NETCDF3_64BIT, NETCDF4_CLASSIC, and NETCDF4
-12.  **SUBSET_DAYS**
+12.  **Output parameter file compression options**
+
+  Descriptions of these options can be found in the [netCDF4-Python package](http://unidata.github.io/netcdf4-python/netCDF4.Dataset-class.html#createVariable)
+
+- NETCDF_ZLIB: False (bool)
+- NETCDF_COMPLEVEL: 4 (int)
+- NETCDF_SIGFIGS: None (bool or int)
+
+13.  **SUBSET_DAYS**
   - Description: Length of unit hydrograph subset in days
   - Type: int
-13.  **CONSTRAIN_FRACTIONS**
+14.  **CONSTRAIN_FRACTIONS**
 
   _Note: True when routing to coastal grid cells, else False_
   - Description: Constrain the final unit hydrographs sum to be less than or equal to the domain fractions
