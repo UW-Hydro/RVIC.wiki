@@ -41,14 +41,14 @@ From the RVIC source code repository, RVIC can be installed using Python's `dist
 
 ```python setup.py install```
 
-This installs a top level script, `rvic_model`, into your bin/ directory and the `rvic` package into your Python path. 
+This installs a top level script, `rvic`, into your bin/ directory and the `rvic` package into your Python path. 
 
 ## Using RVIC
-From the command line, the `rvic_model` executable can be used giving one of the {`parameters`, `convert`, `convolution`} subcommands and a configuration file:
+From the command line, the `rvic` executable can be used giving one of the {`parameters`, `convert`, `convolution`} subcommands and a configuration file:
 
-```rvic_model {parameters, convert, convolution} configuration_file.cfg```
+```rvic {parameters, convert, convolution} configuration_file.cfg```
 
-Other command line options can be found using `rvic_model -h`
+Other command line options can be found using `rvic -h`
 
 The `rvic` package is also available from within the Python interpreter.  For example:
 
@@ -61,20 +61,20 @@ The `rvic` package is also available from within the Python interpreter.  For ex
 
   1.  [Begin by developing the necessary inputs](https://github.com/jhamman/RVIC/wiki/Developing-RVIC-input-files)
   2.  [Setup the `parameters` configuration file](https://github.com/jhamman/RVIC/wiki/parameters-configuration-file)
-  3.  run `rvic_model parameters your_config_file -np=$NPROCESSORS`
+  3.  run `rvic parameters your_config_file -np=$NPROCESSORS`
     
     where $NPROCESSORS is the number of processors to use
  
 **If you are migrating from an existing routing model setup based on the C version of the original [VIC routing model](https://github.com/UW-Hydro/VIC_Routing):**
 
   1.  [Setup the `convert` config file.](https://github.com/jhamman/RVIC/wiki/convert-configuration-file)
-  2.  run `rvic_model convert your_config_file`
+  2.  run `rvic convert your_config_file`
 
 *Note, only the C version of the routing model is currently able to be converted to RVIC parameters.  If you need to convert a routing setup from the Fortran version of the routing model, a converter will need to be written in [`rvic/core/convert.py`](https://github.com/jhamman/RVIC/blob/feature/output_file_chunks/rvic/core/convert.py).  A stub for this is already present in the code.*
 
 ####Doing the Streamflow Routing
   1.  [Setup the `convolution` configuration file](https://github.com/jhamman/RVIC/wiki/convolution-configuration-file)
-  2.  run `rvic_model convolution your_config_file`
+  2.  run `rvic convolution your_config_file`
 
 Examples of all configuration files can be found in `[RVIC/config/](https://github.com/jhamman/RVIC/tree/master/config)` directory
 
