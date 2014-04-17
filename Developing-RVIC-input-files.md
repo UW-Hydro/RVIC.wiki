@@ -21,7 +21,12 @@ Using the Flow Direction raster and ArcGIS, develop two new raster datasets:
 - basin_id (Spatial Analyst - Hydrology - Basin)
 - land_mask (Raster Calculator: NoData = 0, everything else = 1) 
 
-###4.  Combine all into netcdf format file
+###4. Calculate Source_Area  
+You can use the "upstream_drainagearea" Ascii files that are part of Wu's data (units = m^2), or obtain them using ArcGIS (Spatial Analyst - Hydrology - Flow Accumulation) (units = # of grid cells).
+
+*Note:  This field is not currently used in the RVIC model.*
+
+###5.  Combine all into netcdf format file
 Use gdal translate to convert all Ascii files to netcdf, then use ncks to combine all variables into 1 file (append). Use ncatted to modify the long_names and units for future reference.
 
 `gdal_translate -of netCDF <ascii input file> <netCDF file>`
