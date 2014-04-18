@@ -1,7 +1,12 @@
-####Development
+##Development
 RVIC has been developed at the University of Washington, primarily by Joe Hamman, but with the help of others in the Land Surface Hydrology Group.  There are plenty of features that could be added to RVIC in the future so feel free to fork the repository and contribute.  
 
-####Testing
+#### Upcoming Development
+1.  History file restarts to further support short model runs.
+2.  Possible distributed application to support full grid routing (rather than source to sink only).
+3.  Plans to couple directly to VIC.
+
+##Testing
 A three tiered test platform has been developed for the RVIC model.
 
 These tests are executed and controlled by `RVIC/tests/run_tests.py`.  This script controls which tests are executed and where they read/write to.  
