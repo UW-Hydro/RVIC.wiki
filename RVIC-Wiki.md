@@ -43,6 +43,8 @@ From the RVIC source code repository, RVIC can be installed using Python's `dist
 
 This installs a top level script, `rvic`, into your bin/ directory and the `rvic` package into your Python path. 
 
+If you don't want to use the Anaconda installation I've shown above, you can build the package in place using `python setup.py develop`.
+
 ## Using RVIC
 From the command line, the `rvic` executable can be used giving one of the {`parameters`, `convert`, `convolution`} subcommands and a configuration file:
 
