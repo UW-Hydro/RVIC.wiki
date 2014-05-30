@@ -119,10 +119,10 @@ Descriptions of these options can be found in the [netCDF4-Python package](http:
   - Description: Land Mask variable name 
   - Type: char
 5.  **FRACTION_VAR**
-  - Description: Latitude variable name 
+  - Description: Land fraction of Grid Cell
   - Type: char
 6.  **AREA_VAR**
-  - Description: Longitude variable name 
+  - Description: Grid Cell Area
   - Type: char
 
 ###INITIAL_STATE
