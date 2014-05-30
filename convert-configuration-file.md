@@ -71,10 +71,10 @@ Domain file describing the grid that the UHS files were developed on.
   - Description: Land Mask variable name 
   - Type: char
 5.  **FRACTION_VAR**
-  - Description: Latitude variable name 
+  - Description: Land fraction of Grid Cell
   - Type: char
 6.  **AREA_VAR**
-  - Description: Longitude variable name 
+  - Description: Grid Cell Area
   - Type: char
 
 ###NEW DOMAIN
