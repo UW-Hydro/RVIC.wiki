@@ -31,7 +31,7 @@ source activate rvic
 
 Now, download the RVIC source code:
 
-```git clone git@github.com:jhamman/RVIC.git RVIC```
+```git clone https://github.com/jhamman/RVIC.git```
 
 From the RVIC source code repository, RVIC can be installed using Python's `distutils`:
 
