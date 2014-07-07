@@ -18,20 +18,16 @@ The easiest way to install RVIC and its dependencies is to use the [Anaconda Pyt
 
 To install Anaconda, follow these two simple steps (check to make sure the installer version is the most current)
 
-1.  download the installer...
+1.  download and run the Anaconda installer:  http://continuum.io/downloads
 
-```curl -O http://09c8d0b2229f813c1b93-c95ac804525aac4b6dba79b00b39d1d3.r79.cf1.rackcdn.com/Anaconda-1.9.1-Linux-x86_64.sh```
-
-2.  run the installer...
-
-```bash Anaconda-1.9.1-Linux-x86_64.sh```
-
-3.  setup a virtual environment for RVIC
+2.  setup a virtual environment for RVIC
 
 ```
 conda create -n rvic anaconda
 source activate rvic
 ```
+
+*Note:  you'll need to do the `source activate rvic` to activate the RVIC virtual environment in any new shells.  
 
 Now, download the RVIC source code:
 
