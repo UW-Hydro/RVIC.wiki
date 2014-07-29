@@ -145,12 +145,15 @@ Descriptions of these options can be found in the [netCDF4-Python package](http:
 3.  **TIME_VAR**
   - Description: Time variable name
   - Type: char
-4.  **DATL_LIQ_FLDS**
+4.  **LATITUDE_VAR**
+  - Description: Latitude variable name 
+  - Type: char
+5.  **DATL_LIQ_FLDS**
   - Description: Liquid variable names (e.g. runoff, baseflow)
   - Type: char 
-5.  **START**
+6.  **START**
   - Description: start date, date format YYYY[-MM[-DD]]
   - Type: char 
-6.  **END**
+7.  **END**
   - Description: start date, date format YYYY[-MM[-DD]]
   - Type: char
